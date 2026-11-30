@@ -16,6 +16,7 @@ THis Repo is for Solution of leetcode problem
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1652-defuse-the-bomb](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -159,6 +160,7 @@ THis Repo is for Solution of leetcode problem
 | [0447-number-of-boomerangs](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/0447-number-of-boomerangs/) | Medium |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2103-rings-and-rods](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2103-rings-and-rods/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
@@ -177,6 +179,7 @@ THis Repo is for Solution of leetcode problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [3153-sum-of-digit-differences-of-all-pairs](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3153-sum-of-digit-differences-of-all-pairs/) | Medium |
 ## Stack
