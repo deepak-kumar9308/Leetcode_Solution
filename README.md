@@ -62,6 +62,7 @@ THis Repo is for Solution of leetcode problem
 | [2942-find-words-containing-character](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2942-find-words-containing-character/) | Easy |
 | [3110-score-of-a-string](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3110-score-of-a-string/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -99,6 +100,7 @@ THis Repo is for Solution of leetcode problem
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
