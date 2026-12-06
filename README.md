@@ -13,6 +13,7 @@ THis Repo is for Solution of leetcode problem
 | [0867-transpose-matrix](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/0867-transpose-matrix/) | Easy |
 | [1184-distance-between-bus-stops](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1184-distance-between-bus-stops/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
+| [1313-decompress-run-length-encoded-list](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1652-defuse-the-bomb](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1652-defuse-the-bomb/) | Easy |
