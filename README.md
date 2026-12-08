@@ -25,6 +25,7 @@ THis Repo is for Solution of leetcode problem
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2256-minimum-average-difference](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2256-minimum-average-difference/) | Medium |
 | [2500-delete-greatest-value-in-each-row](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2706-buy-two-chocolates/) | Easy |
@@ -204,6 +205,7 @@ THis Repo is for Solution of leetcode problem
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2256-minimum-average-difference/) | Medium |
 | [3028-ant-on-the-boundary](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3028-ant-on-the-boundary/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
