@@ -137,6 +137,7 @@ THis Repo is for Solution of leetcode problem
 | [0043-multiply-strings](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/0043-multiply-strings/) | Medium |
 | [0189-rotate-array](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/0189-rotate-array/) | Medium |
 | [0447-number-of-boomerangs](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/0447-number-of-boomerangs/) | Medium |
+| [1025-divisor-game](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1025-divisor-game/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2409-count-days-spent-together](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2409-count-days-spent-together/) | Easy |
@@ -260,4 +261,20 @@ THis Repo is for Solution of leetcode problem
 | ------- | ------- |
 | [2413-smallest-even-multiple](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2413-smallest-even-multiple/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1025-divisor-game/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1025-divisor-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1025-divisor-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1025-divisor-game/) | Easy |
 <!---LeetCode Topics End-->
