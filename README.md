@@ -21,6 +21,7 @@ THis Repo is for Solution of leetcode problem
 | [1748-sum-of-unique-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
@@ -57,6 +58,7 @@ THis Repo is for Solution of leetcode problem
 | [1678-goal-parser-interpretation](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2103-rings-and-rods](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2103-rings-and-rods/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -101,6 +103,7 @@ THis Repo is for Solution of leetcode problem
 | [0016-3sum-closest](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/0016-3sum-closest/) | Medium |
 | [0189-rotate-array](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/0189-rotate-array/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/deepak-kumar9308/Leetcode_Solution/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
